@@ -1,0 +1,28 @@
+#include <iostream>
+git
+using namespace std;
+
+int main(){
+   int a, b;
+
+   cout << "Ingrese primer numero: " ;
+   cin >> a;
+
+   cout << "Ingrese segundo numero: " ;
+   cin >> b;
+
+   //Operaciones aritmeticas
+   int suma = a + b;
+   int diferencia = a - b;
+   int producto = a * b;
+   int division = a / b;
+   int residuo = a % b;
+
+   cout << "Suma: " << suma << endl;
+   cout << "Diferencia: " << diferencia << endl;
+   cout << "Producto: " << producto << endl;
+   cout << "Division: " << division << endl;
+   cout << "Residuo: " << residuo << endl;
+
+return 0;
+}
