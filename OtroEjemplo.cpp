@@ -4,7 +4,8 @@ using namespace std;
 
 int main(){
    int a, b;
-
+   //Pedir que usuario ingrese numero
+   
    cout << "Ingrese primer numero: " ;
    cin >> a;
 
@@ -19,7 +20,7 @@ int main(){
    int residuo = a % b;
 
    //Mostrar resultados 
-   
+
    cout << "Suma: " << suma << endl;
    cout << "Diferencia: " << diferencia << endl;
    cout << "Producto: " << producto << endl;
