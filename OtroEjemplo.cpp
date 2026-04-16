@@ -18,11 +18,12 @@ int main(){
    int division = a / b;
    int residuo = a % b;
 
+   //Mostrar resultados 
+   
    cout << "Suma: " << suma << endl;
    cout << "Diferencia: " << diferencia << endl;
    cout << "Producto: " << producto << endl;
    cout << "Division: " << division << endl;
-   cout << "Residuo: " << residuo << endl;
-
+   cout << "Residuo: " << division << endl;
 return 0;
 }
