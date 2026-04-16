@@ -5,6 +5,8 @@ using namespace std;
 
 int main()
 {
+  //Declarar variables para areas
+  
    double radio, areaCirculo, areaCirculo2, areaCirculo3, areaCuadrado;
    int base, altura, areaTriangulo;
 
