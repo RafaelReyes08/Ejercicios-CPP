@@ -6,7 +6,7 @@ using namespace std;
 int main()
 {
   //Declarar variables para areas
-  
+
    double radio, areaCirculo, areaCirculo2, areaCirculo3, areaCuadrado;
    int base, altura, areaTriangulo;
 
@@ -41,5 +41,8 @@ int main()
    areaTriangulo = (base * altura)/2;
 
    cout << "Su area del triangulo es el siguiente: " << areaTriangulo << endl;
+
+ //Finaliza el codigo
+ 
  return 0;
 }

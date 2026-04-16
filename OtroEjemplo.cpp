@@ -5,7 +5,7 @@ using namespace std;
 int main(){
    int a, b;
    //Pedir que usuario ingrese numero
-   
+
    cout << "Ingrese primer numero: " ;
    cin >> a;
 
@@ -26,5 +26,8 @@ int main(){
    cout << "Producto: " << producto << endl;
    cout << "Division: " << division << endl;
    cout << "Residuo: " << division << endl;
+
+//Finaliza el codigo
+
 return 0;
 }
